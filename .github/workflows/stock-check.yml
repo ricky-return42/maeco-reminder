@@ -5,7 +5,7 @@ name: Meaco stock check
 # updated state.json back so it only alerts on out-of-stock -> in-stock changes.
 on:
   schedule:
-    - cron: "*/5 * * * *"    # every 5 minutes — GitHub's fastest allowed cadence.
+    - cron: "*/30 * * * *"    # every 30 minutes — GitHub's fastest allowed cadence.
                              # (Free & unlimited on public repos. May be delayed under load.)
   workflow_dispatch: {}       # lets you trigger a run manually from the Actions tab
 
